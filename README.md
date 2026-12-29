@@ -63,7 +63,7 @@ Demonstrates how to load the cosmic-web environment catalog of Hatamnia et al. 2
 
 If you use any part of this pipeline or catalog, please cite:
 
-- Hatamnia et al. 2026b (arXiv link coming soon) 
+- Hatamnia et al. 2026b [(arXiv)](https://arxiv.org/abs/2612.00137)  
 - Hatamnia et al. 2026a [(ADS)](https://ui.adsabs.harvard.edu/abs/2025arXiv251110727H/abstract)  
 - Taamoli et al. 2024 [(ADS)](https://ui.adsabs.harvard.edu/abs/2024ApJ...966...18T/abstract)  
 - Chartab et al. 2020 [(ADS)](https://ui.adsabs.harvard.edu/abs/2020ApJ...890....7C/abstract)  
